@@ -1,0 +1,11 @@
+services:
+  forgejo:
+    ports: ["3000:3000", "2222:22"]
+  sonarqube:
+    ports: ["9000:9000"]
+  nexus:
+    ports: ["8081:8081", "5000:5000"]
+  grafana:
+    ports: ["3001:3000"]
+  infra-db:
+    ports: ["5432:5432"]
