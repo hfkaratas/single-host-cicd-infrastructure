@@ -21,7 +21,7 @@ grafana.<your-domain>.com {
 docs.<your-domain>.com {
     @docs path /swagger-ui/* /swagger-ui-html /v3/api-docs* /login /logout
     handle @docs {
-        reverse_proxy gigo-backend:8082
+        reverse_proxy spring-backend:8082
     }
     handle {
         respond 404
@@ -29,7 +29,7 @@ docs.<your-domain>.com {
 }
 
 www.<your-domain>.com {
-    reverse_proxy gigo-frontend:80
+    reverse_proxy react-frontend:80
 }
 
 <your-domain>.com {
