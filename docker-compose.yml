@@ -99,6 +99,8 @@ services:
     image: sonatype/nexus3:3.98.3-alpine
     container_name: nexus
     restart: unless-stopped
+    ports:
+      - "127.0.0.1:5000:5000"    # Docker registry, reachable only from the host
     volumes:
       - nexus-data:/nexus-data
     networks:
